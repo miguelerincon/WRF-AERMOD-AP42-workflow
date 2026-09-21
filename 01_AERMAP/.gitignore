@@ -1,0 +1,12 @@
+dem/
+exe/
+
+input/*.OUT
+input/*.TMP
+input/.*.swp
+
+input/aermap_monteria.inp
+input/aermap_monteria.out
+input/AERMAP.out
+
+README.md.save

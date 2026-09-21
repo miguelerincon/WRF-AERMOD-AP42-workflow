@@ -1,0 +1,12 @@
+** AERMAP - VERSION 24142                                              09/01/26
+**                                                                     12:14:45
+**  AERMAP MONTERIA
+** 
+** A total of      2  NED files were used
+** A total of      1  sources were processed
+** No user-specifed DOMAIN; all available data used
+** ANCHORXY  403907.0 968376.0 403907.0 968376.0 18 3
+** Terrain heights were extracted by default
+  
+SO ELEVUNIT METERS
+SO LOCATION  F01           POINT        403907.00     968376.00         16.12
