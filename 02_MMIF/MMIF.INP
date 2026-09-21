@@ -1,0 +1,46 @@
+Start    2025-05-30_12:00:00
+Stop     2025-07-01_12:00:00
+TimeZone -05
+
+METFORM  WRF
+GRID     IJ 0 0 0 0
+POINT    LATLON 8.816 -75.850
+
+LAYERS   TOP 5 10 15 20 30 40 50 60 80 100 120 140 160 200 240 280 320 400 480 560 640 720 800 1000 1200 1400 1600 2000 3000 4000
+AER_LAYERS   1 30
+CLOUDCOVER   WRF
+AER_MIXHT    MMIF
+AER_USE_TSKC F
+AER_USE_NEW  T
+FSL_INTERVAL 1
+AER_MIN_SPEED 0
+AER_LAYERS   1 30
+# ===== NUEVAS OPCIONES PARA CORREGIR LA FÍSICA =====
+# Opción 1: Usar AERSURFACE (RECOMENDADA)
+# AERSURFACE_INPUT output/aermet_LL_wrf.aersfc
+
+# ===== OPCIONAL: Forzar uso de datos de WRF =====
+# USE_Z0_FROM_WRF T
+# USE_BOWEN_FROM_WRF T
+
+
+output aermet bat    ../03_AERMET/aermet_LL_wrf.bat
+output aermet Useful ../03_AERMET/aermet_LL_wrf.info
+output aermet onsite ../03_AERMET/aermet_LL_wrf.dat
+output aermet fsl    ../03_AERMET/aermet_LL_wrf.fsl
+output aermet aersfc ../03_AERMET/aermet_LL_wrf.aersfc
+
+# AERMOD → quedan en 02_MMIF/output/aermod/
+output aermod useful output/aermod_LL_wrf.info
+output aermod sfc    output/aermod_LL_wrf.sfc
+output aermod pfl    output/aermod_LL_wrf.pfl
+
+# QAPLOT → quedan en 02_MMIF/output/qaplot/
+output qaplot bln    output/test_wrf_domain.bln
+output qaplot dat    output/test_wrf_points.dat
+output qaplot kml    output/test_wrf_qaplot.km
+
+input input/caso02
+
+
+

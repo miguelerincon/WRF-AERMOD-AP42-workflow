@@ -1,0 +1,21 @@
+# Datos WRF de entrada — archivos muy grandes
+input/wrfout_*
+input/caso02
+input/caso03
+
+# Ejecutables
+*.exe
+
+# Logs y archivos temporales
+*.log
+*.aux.xml
+
+# Configuraciones históricas/pruebas
+monteria-mmif3.inp
+
+# Resultados alternativos / pruebas
+output/aermod_LL_wrf_caso06.*
+output/*.normal
+
+# Resultados de pruebas/caso06
+output/test_wrf_*_caso06.*
