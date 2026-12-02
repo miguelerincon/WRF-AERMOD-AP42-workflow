@@ -1,0 +1,564 @@
+ AERMET_SETUP
+ SUCCESSFUL
+
+ AERMET VERSION  26135
+
+ START PROCESSING DATE/TIME: SEPTEMBER 13, 2026  14:08:52 PM
+
+ RUNSTREAM CONTROL FILE: aermet_LL_wrf.IN1
+
+
+ ****************************  INPUT SUMMARY **************************** 
+
+ PROCESSING STAGES 1 AND 2
+
+
+
+ 1.  JOB FILE NAMES
+
+ MESSAGES   OPEN     aermet_LL_wrf.ER1
+ REPORT     OPEN     aermet_LL_wrf.OU1
+ DEBUG      NO FILE
+
+
+
+ 2. UPPERAIR DATA
+
+ PROCESSING DATES: 05/30/2025 - 07/01/2025
+
+                    SITE ID     LATITUDE    LONGITUDE     TIME ADJUSTMENT    ELEVATION
+                   --------     --------    ---------     ---------------    ---------
+ LOCATION:            99999         8.83       -75.85             5               9.31
+
+ DATA FILE:      OPEN      AERMET_LL_WRF.FSL
+ EXTRACT FILE:   OPEN      AERMET_LL_WRF.FSL.IQA
+ QAOUT FILE:     OPEN      AERMET_LL_WRF.FSL.OQA
+
+ UPPER AIR DATA ABOVE 5000 NOT EXTRACTED
+
+ UPPER AIR AUTOMATIC DATA CHECKS ARE: OFF
+
+
+
+ 3. SURFACE DATA
+
+ NO PROCESSING REQUESTED
+
+
+
+
+ 4. ONSITE DATA
+
+ NO PROCESSING REQUESTED
+
+
+
+
+ 5. PROG DATA
+
+ PROCESSING DATES: 05/30/2025 - 07/01/2025
+
+                    SITE ID     LATITUDE    LONGITUDE     TIME ADJUSTMENT    ELEVATION
+                   --------     --------    ---------     ---------------    ---------
+ LOCATION:            99999         8.83       -75.85             0               9.31
+
+ DATA FILE:      OPEN      AERMET_LL_WRF.DAT
+ QAOUT FILE:     OPEN      AERMET_LL_WRF.DAT.OQA
+
+ GRID CELL TYPE: OVERLAND
+
+ NUMBER OF OBSERVATIONS/HOUR:  1
+
+ DELTA T HEIGHTS:    2.00    2.50
+
+ THRESHOLD WIND SPEED (M/S):    0.00
+
+ HEIGHTS FOR TOWER DATA (M) BASED ON THE OSHEIGHTS KEYWORD:
+
+ 3500.00
+ 2500.00
+ 1800.00
+ 1500.00
+ 1300.00
+ 1100.00
+  900.00
+  760.00
+  680.00
+  600.00
+  520.00
+  440.00
+  360.00
+  300.00
+  260.00
+  220.00
+  180.00
+  150.00
+  130.00
+  110.00
+   90.00
+   70.00
+   55.00
+   45.00
+   35.00
+   25.00
+   17.50
+   12.50
+    7.50
+    2.50
+    2.00
+
+
+
+ 6. METPREP DATA
+
+ PROCESSING DATES: 05/30/2025 - 07/01/2025
+
+                    SITE ID     LATITUDE    LONGITUDE     TIME ADJUSTMENT
+                   --------     --------    ---------     ---------------
+ LOCATION:            99999         8.83       -75.85             5
+
+ OUTPUT FILE:    OPEN      aermet_LL_wrf.SFC
+ PROFILE FILE:   OPEN      aermet_LL_wrf.PFL
+
+ METPREP PROCESSING OPTIONS
+ PROCESS                     OPTION  DESCRIPTION
+
+ WIND DIRECTION              NORAND  WIND DIRECTIONS ARE NOT RAMDOMNIZED
+ STABLE BOUNDARY LAYER       ADJ_U*  ADJUSTED U* USED
+ ASOS WIND ADJUSTMENT        NO_ADJ  ASOS WIND ARE NOT ADJUSTED FOR TRUNCATION
+ CLOUD COVER                 NO_SUB  CLOUD COVER NOT SUBSTITUTED
+ TEMPERATURE                 SUB_TT  TEMPERATURE SUBSTITUTED
+ UPPER AIR SELECTION         SUNRISE SOUNDING SELECTION BASED ON SUNRISE TIME
+ SOUNDING TIME WINDOW: -6   6
+ UPPER AIR SUBSTITUTION WILL NOT BE SUBSTITUTED
+
+
+ ****************************  QA SUMMARY **************************** 
+
+
+ UPPERAIR DATA
+
+
+ VARIABLE   MISSING VALUE   LOWER BOUND          UPPER BOUND
+ UAPR       99999.00        <= 500.00            >= 1099.90          
+ UAHT      -99999.00        < 0.00               > 5000.00           
+ UATT       -9990.00        <= -35.00            >= 35.00            
+ UATD       -9990.00        <= -35.00            >= 35.00            
+ UAWD         999.00        < 0.00               > 360.00            
+ UAWS        9990.00        <= 0.00              >= 50.00            
+
+ LEVEL                VARIABLE       #          #        LOWER       UPPER        %
+                                    OBS      MISSING     BOUND       BOUND     ACCEPTED
+         SURFACE        UAPR        745          0          0          0        100.00
+                        UAHT        745          0          0          0        100.00
+                        UATT        745          0          0          0        100.00
+                        UATD        745          0          0          0        100.00
+                        UAWD        745          0          0          0        100.00
+                        UAWS        745          0          0          0        100.00
+
+      0 -  500 M        UAPR       8237          0          0          0        100.00
+                        UAHT       8237          0          0          0        100.00
+                        UATT       8237          0          0          0        100.00
+                        UATD       8237          0          0          0        100.00
+                        UAWD       8237          0          0          0        100.00
+                        UAWS       8237          0         11          0         99.87
+
+    500 - 1000 M        UAPR       2980          0          0          0        100.00
+                        UAHT       2980          0          0          0        100.00
+                        UATT       2980          0          0          0        100.00
+                        UATD       2980          0          0          0        100.00
+                        UAWD       2980          0          0          0        100.00
+                        UAWS       2980          0          0          0        100.00
+
+   1000 - 1500 M        UAPR       1490          0          0          0        100.00
+                        UAHT       1490          0          0          0        100.00
+                        UATT       1490          0          0          0        100.00
+                        UATD       1490          0          0          0        100.00
+                        UAWD       1490          0          0          0        100.00
+                        UAWS       1490          0          0          0        100.00
+
+   1500 - 2000 M        UAPR       1490          0          0          0        100.00
+                        UAHT       1490          0          0          0        100.00
+                        UATT       1490          0          0          0        100.00
+                        UATD       1490          0          0          0        100.00
+                        UAWD       1490          0          0          0        100.00
+                        UAWS       1490          0          0          0        100.00
+
+   2000 - 2500 M        UAPR          0          0          0          0           NaN
+                        UAHT          0          0          0          0           NaN
+                        UATT          0          0          0          0           NaN
+                        UATD          0          0          0          0           NaN
+                        UAWD          0          0          0          0           NaN
+                        UAWS          0          0          0          0           NaN
+
+   2500 - 3000 M        UAPR        745          0          0          0        100.00
+                        UAHT        745          0          0          0        100.00
+                        UATT        745          0          0          0        100.00
+                        UATD        745          0          0          0        100.00
+                        UAWD        745          0          0          0        100.00
+                        UAWS        745          0          0          0        100.00
+
+   3000 - 3500 M        UAPR          0          0          0          0           NaN
+                        UAHT          0          0          0          0           NaN
+                        UATT          0          0          0          0           NaN
+                        UATD          0          0          0          0           NaN
+                        UAWD          0          0          0          0           NaN
+                        UAWS          0          0          0          0           NaN
+
+   3500 - 4000 M        UAPR        745          0          0          0        100.00
+                        UAHT        745          0          0          0        100.00
+                        UATT        745          0          0          0        100.00
+                        UATD        745          0          0          0        100.00
+                        UAWD        745          0          0          0        100.00
+                        UAWS        745          0          0          0        100.00
+
+        > 4000 M        UAPR          0          0          0          0           NaN
+                        UAHT          0          0          0          0           NaN
+                        UATT          0          0          0          0           NaN
+                        UATD          0          0          0          0           NaN
+                        UAWD          0          0          0          0           NaN
+                        UAWS          0          0          0          0           NaN
+
+ NON-QA SUMMARY CHECKS
+
+ CALM WIND CONDITIONS (WS=0, WD=0):        0
+ ZERO WIND SPEED; NON-ZERO WIND DIRECTION:       11
+ DEW POINT GREATER THAN DRY BULB TEMPERATURE:        7
+ NUMBER OF SOUNDINGS THAT DO NOT EXTEND TO 5000 M:      745
+
+ NUMBER OF DAYS WITH NO SOUNDINGS:    1
+ SEE MESSAGE CODE I28 IN MESSAGE FILE FOR DATES
+
+ NUMBER OF DAYS WITH SOUNDINGS BUT NO AM SOUNDINGS:    0
+
+
+ PROG DATA
+
+ VARIABLE   MISSING VALUE   LOWER BOUND          UPPER BOUND
+ HFLX        -999.00        <= -100.00           >= 800.00           
+ LFLX        -999.00        <= -100.00           >= 800.00           
+ USTR          -9.00        <= 0.00              >= 2.00             
+ MHGT        9999.00        <= 0.00              >= 4000.00          
+ ZOHT         999.00        <= 0.00              >= 2.00             
+ INSO        9999.00        < 0.00               > 1250.00           
+ DT01           9.00        <= -2.00             >= 5.00             
+ VPTG          -9.00        < 0.01               > 0.10              
+ MOBL      -99999.00        < -8888.00           > 8888.00           
+ WSTR          -9.00        < 0.00               > 2.00              
+ PRCP          -9.00        < 0.00               > 254.00            
+ PRES       99999.00        <= 750.00            >= 1099.90          
+ TSKC          99.00        < 0.00               > 10.00             
+   TT          99.00        <= -30.00            >= 40.00            
+   WD         999.00        < 0.00               > 360.00            
+   WS          99.00        < 0.00               > 50.00             
+   RH         999.00        < 0.00               > 100.00            
+
+
+HOURLY VALUES
+
+
+ LEVEL                VARIABLE       #          #        LOWER       UPPER        %
+                                    OBS      MISSING     BOUND       BOUND     ACCEPTED
+     SCALAR             HFLX        745          0          0          0        100.00
+                        LFLX        745          0          0          0        100.00
+                        USTR        745          0          0          0        100.00
+                        MHGT        745          0          0          0        100.00
+                        ZOHT        745          0          0          0        100.00
+                        INSO        745          0          0          0        100.00
+                        DT01        745          0          0          0        100.00
+                        VPTG        745          0          0          0        100.00
+                        MOBL        745          0          0          0        100.00
+                        WSTR        745          0          0          0        100.00
+                        PRCP        745          0          0          0        100.00
+                        PRES        745          0          0          0        100.00
+                        TSKC        745          0          0          0        100.00
+    2.000 M               TT        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+    2.500 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+    7.500 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+   12.500 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+   17.500 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+   25.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+   35.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+   45.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+   55.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+   70.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+   90.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+  110.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+  130.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+  150.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+  180.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+  220.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+  260.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+  300.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+  360.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+  440.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+  520.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+  600.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+  680.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+  760.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+  900.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+ 1100.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+ 1300.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+ 1500.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+ 1800.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+ 2500.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+ 3500.000 M               TT        745          0          0          0        100.00
+                          WD        745          0          0          0        100.00
+                          WS        745          0          0          0        100.00
+                          RH        745          0          0          0        100.00
+
+ WIND AND TEMPERATURE CHECKS (IF APPLICABLE)
+ NUMBER OF OBS:
+
+      0 CALM WINDS (< THRESHOLD)
+      0 NO INPUT WD WITH WS
+      0 NO INPUT WD WITH WS
+
+
+ ****************************  SFC CHARACTERISTICS SUMMARY **************************** 
+
+
+ PRIMARY SITE CHARACTERISTICS
+
+YEAR: 2025 FREQUENCY MONTHLY
+           NUMBER OF SECTORS:   1
+
+ YEAR   MONTH        BEGIN SECTOR    END SECTOR     ALBEDO      BOWEN RATIO    ROUGHNESS LENGTH (M)
+ 2025   JANUARY        0.            360.           0.99         0.99          0.9900
+ 2025   FEBRUARY       0.            360.           0.99         0.99          0.9900
+ 2025   MARCH          0.            360.           0.99         0.99          0.9900
+ 2025   APRIL          0.            360.           0.99         0.99          0.9900
+ 2025   MAY            0.            360.           0.20         0.25          0.1200
+ 2025   JUNE           0.            360.           0.20         0.06          0.1200
+ 2025   JULY           0.            360.           0.20         0.01          0.1200
+ 2025   AUGUST         0.            360.           0.99         0.99          0.9900
+ 2025   SEPTEMBER      0.            360.           0.99         0.99          0.9900
+ 2025   OCTOBER        0.            360.           0.99         0.99          0.9900
+ 2025   NOVEMBER       0.            360.           0.99         0.99          0.9900
+ 2025   DECEMBER       0.            360.           0.99         0.99          0.9900
+
+
+ ****************************  OBSERVATIONS PER DAY SUMMARY **************************** 
+
+
+ STARTING: 30-MAY-2025
+ ENDING: 01-JUL-2025
+
+                   ***** TOTAL OBSERVATION COUNTS *****
+
+ NWS UPPER AIR  OBS    745
+ NWS SURFACE    OBS      0
+ PROG           OBS    745
+ 1-MIN ASOS HR  OBS      0
+
+                   ***** DAILY OUTPUT STATISTICS *****
+
+        2025 MO/DY:   05/30   05/31   06/01   06/02   06/03   06/04   06/05   06/06   06/07   06/08
+  NWS UPPER AIR  OBS    0      18      24      24      24      24      24      24      24      24
+  NWS SURFACE    OBS    0       0       0       0       0       0       0       0       0       0
+  PROG           OBS    0      18      24      24      24      24      24      24      24      24
+  1-MIN ASOS HR  OBS    0       0       0       0       0       0       0       0       0       0
+
+        2025 MO/DY:   06/09   06/10   06/11   06/12   06/13   06/14   06/15   06/16   06/17   06/18
+  NWS UPPER AIR  OBS   24      24      24      24      24      24      24      24      24      24
+  NWS SURFACE    OBS    0       0       0       0       0       0       0       0       0       0
+  PROG           OBS   24      24      24      24      24      24      24      24      24      24
+  1-MIN ASOS HR  OBS    0       0       0       0       0       0       0       0       0       0
+
+        2025 MO/DY:   06/19   06/20   06/21   06/22   06/23   06/24   06/25   06/26   06/27   06/28
+  NWS UPPER AIR  OBS   24      24      24      24      24      24      24      24      24      24
+  NWS SURFACE    OBS    0       0       0       0       0       0       0       0       0       0
+  PROG           OBS   24      24      24      24      24      24      24      24      24      24
+  1-MIN ASOS HR  OBS    0       0       0       0       0       0       0       0       0       0
+
+        2025 MO/DY:   06/29   06/30   07/01
+  NWS UPPER AIR  OBS   24      24       7
+  NWS SURFACE    OBS    0       0       0
+  PROG           OBS   24      24       7
+  1-MIN ASOS HR  OBS    0       0       0
+
+
+ ****************************  PBL PROCESSING SUMMARY **************************** 
+
+ NUMBER OF TOTAL CALMS:      0
+
+ NUMBER OF SUBSTITUTIONS (INTERPOLATION) FOR MISSING TEMPERATURE:      0
+
+ NUMBER OF BAD SURFACE RECORDS IN SURFACE FILE:        0
+
+ NUMBER OF BAD PROFILE RECORDS IN SURFACE FILE:        0
+
+
+ ****************************  MESSAGE SUMMARY **************************** 
+
+
+
+ ERROR MESSAGES        0 MESSAGES
+
+
+
+ WARNING MESSAGES        3 MESSAGES
+
+ W02:        1
+ W67:        1
+ W73:        1
+
+
+ INFORMATION MESSAGES      508 MESSAGES
+
+ I01:        1
+ I20:        2
+ I22:        1
+ I23:        1
+ I24:        1
+ I25:        1
+ I26:        1
+ I28:        1
+ I60:        2
+ I61:        1
+ I63:        1
+ I64:        1
+ I66:        1
+ I67:        8
+ I70:        1
+ I71:        1
+ I74:       76
+ I75:      372
+ I77:       32
+ I81:        1
+ I83:        1
+ I84:        1
+
+
+ QA MESSAGES     2045 MESSAGES
+
+ Q19:        1
+ Q21:     1268
+ Q24:       11
+ Q26:       11
+ Q27:        7
+ Q28:      745
+ Q60:        2
+
+
+ AERMET FINISHED SUCCESSFULLY
+
+ END PROCESSING DATE/TIME: SEPTEMBER 13, 2026  14:08:53 PM
