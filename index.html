@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Flujo de trabajo para modelación de dispersión atmosférica mediante WRF, MMIF, AERMET, AERMAP y AERMOD.">
+<title>WRF–AERMOD | Atmospheric Modeling Workflow</title>
+
+<style>
+:root {
+    --background: #f4f6f8;
+    --surface: #ffffff;
+    --text: #243247;
+    --muted: #64748b;
+    --blue: #245b85;
+    --green: #39816c;
+    --orange: #c47b35;
+    --border: #e2e8f0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.65;
+}
+
+header {
+    background: #172b40;
+    color: white;
+    padding: 65px 8%;
+}
+
+header .tag {
+    color: #9fc5df;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+header h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 15px 0;
+    line-height: 1.15;
+}
+
+header p {
+    max-width: 780px;
+    color: #d3dfeb;
+    font-size: 1.1rem;
+}
+
+.container {
+    max-width: 1120px;
+    margin: auto;
+    padding: 45px 24px;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+}
+
+.intro {
+    color: var(--muted);
+    max-width: 800px;
+}
+
+.workflow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin: 30px 0 45px;
+}
+
+.step {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--blue);
+    border-radius: 8px;
+    padding: 15px 18px;
+    font-weight: bold;
+    text-align: center;
+    flex: 1 1 130px;
+}
+
+.step:nth-of-type(3) { border-top-color: var(--green); }
+.step:nth-of-type(5) { border-top-color: var(--orange); }
+
+.arrow {
+    color: var(--muted);
+    font-size: 1.3rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 23px;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: var(--blue);
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.card a, .button {
+    color: var(--blue);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover, .button:hover {
+    text-decoration: underline;
+}
+
+.results {
+    background: #eaf0f5;
+    border-radius: 10px;
+    padding: 28px;
+    margin-top: 45px;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.button {
+    display: inline-block;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 11px 17px;
+}
+
+footer {
+    background: #172b40;
+    color: #d3dfeb;
+    padding: 25px 8%;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #9fc5df;
+}
+
+@media (max-width: 600px) {
+    header { padding: 45px 7%; }
+    .arrow { display: none; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="tag">Atmospheric Modeling · Open Workflow</div>
+    <h1>WRF–AERMOD<br>AP-42 Workflow</h1>
+    <p>
+        Flujo de trabajo para el procesamiento de información meteorológica,
+        preparación de receptores y modelación de la dispersión atmosférica
+        mediante herramientas de modelación ambiental.
+    </p>
+</header>
+
+<main class="container">
+
+    <section>
+        <h2>Descripción del proyecto</h2>
+        <p class="intro">
+            Este repositorio integra diferentes herramientas para desarrollar
+            un flujo de modelación atmosférica que conecta los datos
+            meteorológicos generados por WRF con los modelos de dispersión
+            AERMOD. Incluye preparación meteorológica, procesamiento del
+            terreno, definición de receptores y configuración de fuentes
+            de emisión.
+        </p>
+    </section>
+
+    <section>
+        <h2>Flujo de trabajo</h2>
+        <p class="intro">
+            Los componentes se organizan en una secuencia de procesamiento:
+        </p>
+
+        <div class="workflow">
+            <div class="step">WRF</div>
+            <div class="arrow">→</div>
+            <div class="step">MMIF</div>
+            <div class="arrow">→</div>
+            <div class="step">AERMET</div>
+            <div class="arrow">→</div>
+            <div class="step">AERMAP</div>
+            <div class="arrow">→</div>
+            <div class="step">AERMOD</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Módulos del proyecto</h2>
+
+        <div class="grid">
+
+            <article class="card">
+                <h3>01 · AERMAP</h3>
+                <p>
+                    Procesamiento de información topográfica y generación
+                    de receptores para el modelo de dispersión.
+                </p>
+                <a href="https://github.com/miguelerincon/WRF-AERMOD-AP42-workflow/tree/master/01_AERMAP">
+                    Explorar módulo →
+                </a>
+            </article>
+
+            <article class="card">
+                <h3>02 · MMIF</h3>
+                <p>
+                    Conversión de los campos meteorológicos de WRF a formatos
+                    compatibles con los modelos de calidad del aire.
+                </p>
+                <a href="https://github.com/miguelerincon/WRF-AERMOD-AP42-workflow/tree/master/02_MMIF">
+                    Explorar módulo →
+                </a>
+            </article>
+
+            <article class="card">
+                <h3>03 · AERMET</h3>
+                <p>
+                    Procesamiento de datos meteorológicos de superficie
+                    y perfiles verticales para AERMOD.
+                </p>
+                <a href="https://github.com/miguelerincon/WRF-AERMOD-AP42-workflow/tree/master/03_AERMET">
+                    Explorar módulo →
+                </a>
+            </article>
+
+            <article class="card">
+                <h3>04 · AERMOD</h3>
+                <p>
+                    Configuración de fuentes de emisión, simulación de
+                    dispersión y generación de resultados espaciales.
+                </p>
+                <a href="https://github.com/miguelerincon/WRF-AERMOD-AP42-workflow/tree/master/04_AERMOD">
+                    Explorar módulo →
+                </a>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="results">
+        <h2>Repositorio y documentación</h2>
+        <p>
+            Consulta los archivos de configuración, documentación técnica
+            y recursos disponibles en el repositorio del proyecto.
+        </p>
+
+        <div class="actions">
+            <a class="button"
+               href="https://github.com/miguelerincon/WRF-AERMOD-AP42-workflow">
+                Ver repositorio en GitHub
+            </a>
+
+            <a class="button"
+               href="https://github.com/miguelerincon/WRF-AERMOD-AP42-workflow/tree/master/04_AERMOD">
+                Consultar archivos AERMOD
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>WRF–AERMOD AP-42 Workflow · Proyecto de modelación atmosférica</p>
+    <p>
+        <a href="https://github.com/miguelerincon/WRF-AERMOD-AP42-workflow">
+            GitHub Repository
+        </a>
+    </p>
+</footer>
+
+</body>
+</html>
